@@ -1,2 +1,1 @@
-#Learning-Journal
-First Code- Asks for user's name and prints a greeting.
+A learning journal to document my Java progress
